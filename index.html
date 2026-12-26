@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gautam Krishna</title>
+<meta name="claude:search" content="A personal portfolio for Gautam Krishna, a computer science student. His portrait is built from thousands of tiny pictures of his work; scrolling breaks it apart and flies through each piece in 3D, and clicking a card opens its details. Black background, large italic serif name, interactive WebGL.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gautam Krishna, computer science student in AI and machine learning at SRM Institute of Science and Technology.">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<svg id="sign" viewBox="0 0 768 576" preserveAspectRatio="none" aria-hidden="true">
+  <defs><radialGradient id="glow"><stop stop-color="#fff"/><stop offset=".25" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+  <path d="M196 118C150 74 62 128 34 226C10 318 62 372 122 330C158 304 172 262 176 222C176 262 170 330 146 398"/>
+  <path d="M96 232C140 220 190 214 262 196"/>
+  <path d="M520 214C548 190 566 128 584 72C574 124 560 176 552 226"/>
+  <path d="M622 92C598 126 574 146 560 154C584 160 596 204 618 200C640 194 642 164 654 160C662 162 652 188 664 188C680 186 684 150 700 146C706 152 698 172 710 170C724 164 730 128 752 104"/>
+  <circle r="7" fill="url(#glow)"/>
+</svg>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="shade" aria-hidden="true"></div>
+
+<header>
+  <a class="logo" href="#" aria-label="Gautam Krishna, back to home"><svg viewBox="0 0 58 40"><path d="M27 7H19A13 13 0 0 0 19 33H25V20H17"/><path d="M36 3V37M55 4 39 20 55 36"/></svg></a>
+  <div class="c1"><small>Currently:</small>CSE (AI &amp; ML) student, SRM IST</div>
+  <div class="c2"><small>Based in:</small>Thoothukudi, India (<time id="clock"></time>)</div>
+  <nav><small>Navigation:</small><a href="#work">Work</a>, <a href="#about">About</a>, <a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+  <section id="hero">
+    <div class="row">
+      <p>Second-year computer science student<span class="more"> exploring software, intelligent systems, automation and system-level computing</span>. <b>Open to collaborate.</b> Scroll to fly through the work.</p>
+      <button id="explore" class="pill">Explore the work <i><svg viewBox="0 0 12 12"><path d="M6 2v8M3 7l3 3 3-3"/></svg></i></button>
+    </div>
+    <h1><span>Gautam</span> <span>Krishna</span></h1>
+  </section>
+
+  <section id="hud" inert>
+    <button id="now" aria-haspopup="dialog"><b id="num">001</b><span><em id="ttl"></em><small id="cat"></small></span></button>
+    <div><small id="count"></small><button id="home" class="solid"><svg viewBox="0 0 12 12"><path d="M2 2v3h3M2.3 5A4 4 0 1 1 2.5 8"/></svg>Back to home</button></div>
+  </section>
+</main>
+<div id="tip" aria-hidden="true"></div>
+
+<div id="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle" inert>
+  <div class="in">
+    <div class="bar">
+      <button id="close" class="soft"><svg viewBox="0 0 12 12"><path d="M8 2 4 6l4 4"/></svg>Close</button>
+      <span></span>
+      <button id="copy" class="soft"><svg viewBox="0 0 12 12"><path d="M5 7 7 5M5.5 3.5l1-1a2.1 2.1 0 0 1 3 3l-1 1M6.500 8.500l-1 1a2.100 2.100 0 0 1-3-3l1-1"/></svg><span>Copy link</span></button>
+      <a id="go" class="solid" target="_blank" rel="noopener"></a>
+    </div>
+    <small id="pcat"></small>
+    <h2 id="ptitle"></h2>
+    <p id="pdesc"></p>
+    <div id="pbody"></div>
+    <div class="cta">
+      <div><small>Have something in mind?</small><em>Let’s build the next one.</em></div>
+      <a class="solid" href="https://www.linkedin.com/in/gautam-krishna-b-555a0a30a/" target="_blank" rel="noopener">Get in touch</a>
+      <a class="under" href="https://github.com/GautamKrishna007" target="_blank" rel="noopener">See GitHub</a>
+    </div>
+  </div>
+</div>
+
+<div id="load" aria-hidden="true"><svg viewBox="0 0 58 40"><path pathLength="1" d="M27 7H19A13 13 0 0 0 19 33H25V20H17"/><path pathLength="1" d="M36 3V37"/><path pathLength="1" d="M55 4 39 20 55 36"/></svg></div>
+<div id="space" aria-hidden="true"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
